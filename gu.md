@@ -19,7 +19,7 @@ buttons are pressed.
 # 4. load_image_URL() and load_svg()
 
 `gu.load_image_URL()` will return an Image() with the url as it's `src`.
-Pass the XML for an SVG into `gu.load_svg()`, and it will return it as an image. You must use `await`.
+Pass the XML for an SVG into `gu.load_svg()`, and it will return it as an image. You must use `await` with `gu.load_svg()`.
 
 # 5. scale() and scale_by()
 
