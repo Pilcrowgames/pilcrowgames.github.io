@@ -1,6 +1,6 @@
 // this code is messy and unoptimazed, but it dosn't need to be
 
-import * as gu from "../../game_utils.js";
+import * as gu from "../../game_utils.js"
 
 const canvas = gu.canvas
 canvas.width = 400
